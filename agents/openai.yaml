@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PM Project · 项目亮点与盲点"
+  short_description: "从项目记录里挖出被低估的贡献、核实证据，写成复盘、汇报或简历"
+  default_prompt: "请用 $ai-pm-project 从我的项目经历里找出被忽略的贡献和最值得核实的盲点。"
